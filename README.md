@@ -1,7 +1,19 @@
 # CRUSH-TRIANGLE
 <img width="2764" height="3640" alt="love_triangle_poster" src="https://github.com/user-attachments/assets/7058fd1a-4688-4693-9ce2-b24613b01363" />
+Đây rồi — **Tam Giác Crush Vĩ Đại** đã hoàn thành! 🎬
+
+Cốt truyện bi kịch:
+
+- **Gennady** (tourist, Codeforces Rating ∞) → mê mệt Trương Ngọc Ánh, nhưng ngồi code suốt nên không kịp tỏ tình
+- **Trương Ngọc Ánh** (Schannel, Nữ Hoàng Màn Ảnh) → thầm thương Magnus vì mê phong cách tự tin của champion
+- **Magnus Carlsen** (FIDE 2830, vua cờ) → ngưỡng mộ Gennady vì ai mà không kính một người có ELO thuật toán = ∞
+
+**Kết cục:** Không ai được đáp lại. Định mệnh bi kịch. Vũ trụ cười khẩy.
+
+Thể loại: Drama / Romance / Tragedy / Competitive Programming 🏆♟️🎬
 
 Gennady Korotkevich &lt;-> Trương Ngọc Ánh Schannel &lt;-> Magnus Carlsen: 3 con người này crush lẫn nhau
+
 Một concept vui kiểu **vũ trụ tưởng tượng** 😄:
 
 Gennady Korotkevich ↔ Trương Ngọc Ánh ↔ Magnus Carlsen
